@@ -2,8 +2,6 @@
 
 - Bo Zhang, Chi Zhang, <strong>Lei. Lei</strong>, et al. Searching for Solar-Basin Axionlike-Particle Decay with XMM-Newton Blank-Sky Observations. <strong>Under Review</strong> [[arXiv]](https://arxiv.org/abs/2608.24161)
 
-- Hao Wang, Ore Gottlieb, Aman Katira, Muskan Yadav, <strong>Lei. Lei</strong>, et al. The Very Late Time Afterglow of GW170817 Favors a Wobbling Jet. <strong>Under Review</strong> [[arXiv]](https://arxiv.org/abs/2605.13719)
-
 #### Published
 
 - <strong>Lei Lei</strong>*, et al. (2025). A Dense Dark Matter Core of the Subhalo in the Strong Lensing System JVAS B1938+666. <strong>ApJL</strong>. [[DOI]](https://doi.org/10.3847/2041-8213/ae047c)[[arXiv]](https://arxiv.org/abs/2509.07808)
@@ -41,6 +39,8 @@
 - Shang Li, Yun-Feng Liang, Neng-Hui Liao, <strong>Lei. Lei</strong>, et al. (2026). Evidence for GeV emission of the superluminous supernova SN 2017egm. <strong>PRL, Editors’ Suggestion</strong>. <strong>[[Journal Highlight]](https://mp.weixin.qq.com/s/BcrJpXPkysnSAshhMzQtmQ?scene=1&click_id=9)</strong>  [[DOI]](https://doi.org/10.1103/jhhk-ywtl)  [[arXiv]](https://arxiv.org/abs/2407.05968)
 
 - Shu Niu, Qiang Yuan, Shui-Nai Zhang, <strong>Lei. Lei</strong>, et al. (2026). Possible Evidence for Extended X-Ray Emission Surrounding PSR B0656+14 with eROSITA. <strong>ApJ</strong> [[DOI]](https://doi.org/10.3847/1538-4357/ae3466) [[arXiv]](https://arxiv.org/abs/2501.17046)
+
+- Hao Wang, Ore Gottlieb, Aman Katira, Muskan Yadav, <strong>Lei. Lei</strong>, et al. The Very Late Time Afterglow of GW170817 Favors a Ring-Shaped Structure of a Wobbling Jet. <strong>ApJL</strong> [[DOI]](https://doi.org/10.3847/2041-8213/aec26b) [[arXiv]](https://arxiv.org/abs/2605.13719)
 
 - Hao Zhou, Zhi-Ping Jin*, Stefano Covino, <strong>Lei Lei</strong>, et al. (2023). GRB 080503: A Very Early Blue Kilonova and an Adjacent Nonthermal Radiation Component. <strong>ApJ</strong>. [[DOI]](https://doi.org/10.3847/1538-4357/acac9b)[[arXiv]](https://arxiv.org/abs/2212.08555)
 
