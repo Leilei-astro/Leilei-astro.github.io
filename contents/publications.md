@@ -4,7 +4,7 @@
 
 #### Published
 
-- 1. <strong>Lei Lei</strong>*, et al. (2025). A Dense Dark Matter Core of the Subhalo in the Strong Lensing System JVAS B1938+666. <strong>ApJL</strong>. [[DOI]](https://doi.org/10.3847/2041-8213/ae047c)[[arXiv]](https://arxiv.org/abs/2509.07808)
+- (1). <strong>Lei Lei</strong>*, et al. (2025). A Dense Dark Matter Core of the Subhalo in the Strong Lensing System JVAS B1938+666. <strong>ApJL</strong>. [[DOI]](https://doi.org/10.3847/2041-8213/ae047c)[[arXiv]](https://arxiv.org/abs/2509.07808)
 
 - 2. <strong>Lei Lei</strong>, et al. (2024). Black holes as the source of dark energy: A stringent test with high-redshift JWST AGNs. SCIENCE CHINA Physics, Mechanics \& Astronomy<strong>(SCPMA)</strong>. <strong>[[Journal Highlight]](https://mp.weixin.qq.com/s/rzg8QB1PPjAAYCZgdi1AyA) & [[ESI highly cited]](https://mp.weixin.qq.com/s/CCWL1D8Jp5CX4Q3h29EBKg)</strong>  [[DOI]](https://doi.org/10.1007/s11433-023-2233-2)[[arXiv]](https://arxiv.org/abs/2305.03408) 
 
