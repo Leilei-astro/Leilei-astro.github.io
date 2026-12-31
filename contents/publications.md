@@ -1,6 +1,6 @@
 #### Preprint
 
-- Bo Zhang, Chi Zhang, <strong>Lei. Lei</strong>, et al. Searching for Solar-Basin Axionlike-Particle Decay with XMM-Newton Blank-Sky Observations. <strong>Under Review</strong> [[arXiv]](https://arxiv.org/abs/2608.24161)
+- Bo Zhang, Chi Zhang, <strong>Lei. Lei</strong>, et al. Searching for Solar-Basin Axionlike-Particle Decay with XMM-Newton Blank-Sky Observations. <strong>PRD accepted</strong> [[arXiv]](https://arxiv.org/abs/2608.24161)
 
 #### Published
 
@@ -40,14 +40,16 @@
 
 - (18). Shu Niu, Qiang Yuan, Shui-Nai Zhang, <strong>Lei. Lei</strong>, et al. (2026). Possible Evidence for Extended X-Ray Emission Surrounding PSR B0656+14 with eROSITA. <strong>ApJ</strong> [[DOI]](https://doi.org/10.3847/1538-4357/ae3466) [[arXiv]](https://arxiv.org/abs/2501.17046)
 
-- (19). Hao Wang, Ore Gottlieb, Aman Katira, Muskan Yadav, <strong>Lei. Lei</strong>, et al. The Very Late Time Afterglow of GW170817 Favors a Ring-Shaped Structure of a Wobbling Jet. <strong>ApJL</strong> [[DOI]](https://doi.org/10.3847/2041-8213/aec26b) [[arXiv]](https://arxiv.org/abs/2605.13719)
+- (19). Hao Wang, Ore Gottlieb, Aman Katira, Muskan Yadav, <strong>Lei. Lei</strong>, et al. (2026). The Very Late Time Afterglow of GW170817 Favors a Ring-Shaped Structure of a Wobbling Jet. <strong>ApJL</strong> [[DOI]](https://doi.org/10.3847/2041-8213/aec26b) [[arXiv]](https://arxiv.org/abs/2605.13719)
 
-- (20). Hao Zhou, Zhi-Ping Jin*, Stefano Covino, <strong>Lei Lei</strong>, et al. (2023). GRB 080503: A Very Early Blue Kilonova and an Adjacent Nonthermal Radiation Component. <strong>ApJ</strong>. [[DOI]](https://doi.org/10.3847/1538-4357/acac9b)[[arXiv]](https://arxiv.org/abs/2212.08555)
+- (20). Zhi-Ping Jin, Hao Zhou, Stefano Covino, Neng-Hui Liao, Xiang Li, <strong>Lei. Lei</strong>, et al. (2026). A kilonova from an ultra-quick merger of a neutron star binary. <strong>Astronomy Communications</strong> [[DOI]](https://doi.org/10.3724/AstroComm-20260015) [[arXiv]](https://arxiv.org/abs/2109.07694)
 
-- (21). Runduo Liang, Zhengyan Liu, <strong>Lei Lei</strong>, et al. (2023). Kilonova-Targeting Lightcurve Classification for Wide Field Survey Telescope. <strong>Universe</strong>. [[DOI]](https://doi.org/10.3390/universe10010010)[[arXiv]](https://arxiv.org/abs/2312.12169)
+- (21). Hao Zhou, Zhi-Ping Jin*, Stefano Covino, <strong>Lei Lei</strong>, et al. (2023). GRB 080503: A Very Early Blue Kilonova and an Adjacent Nonthermal Radiation Component. <strong>ApJ</strong>. [[DOI]](https://doi.org/10.3847/1538-4357/acac9b)[[arXiv]](https://arxiv.org/abs/2212.08555)
 
-- (22). Zhen-Bo Su, Zhen-Yi Cai, Jun-Xian Wang, Tinggui Wang, Yongquan Xue, Min-Xuan Cai, Lulu Fan, Hengxiao Guo, Zhicheng He, Zizhao He, Xu-Fan Hu, Ji-an Jiang, Ning Jiang, Wen-Yong Kang, <strong>Lei Lei</strong>, et al. (2024). Could the Interband Lag of Active Galactic Nucleus Vary Randomly?. <strong>ApJ</strong>. [[DOI]](https://iopscience.iop.org/article/10.3847/1538-4357/ad86bc)[[arXiv]](https://arxiv.org/abs/2410.10100)
+- (22). Runduo Liang, Zhengyan Liu, <strong>Lei Lei</strong>, et al. (2023). Kilonova-Targeting Lightcurve Classification for Wide Field Survey Telescope. <strong>Universe</strong>. [[DOI]](https://doi.org/10.3390/universe10010010)[[arXiv]](https://arxiv.org/abs/2312.12169)
 
-- (23). Jin-Tai Wu, Si-Yi Jiang, <strong>Lei Lei </strong>, Bing-Qiu Chen. (2020). Mapping the Radial Velocities and Line Intensity Ratios of Diffuse Ionized Medium in the Orion Molecular Cloud Complex(猎户座分子云团中弥散电离介质的视向速度及线强度比分布). <strong>Acta Astronomica Sinica(天文学报)</strong>. [[PDF]](http://www.pmo.cas.cn/xscbw/twxb/xbll/2020_61/2020_61_6/202012/P020201202463611510182.pdf)[[NASA/ADS]](https://ui.adsabs.harvard.edu/abs/2020AcASn..61...68W/abstract)
+- (23). Zhen-Bo Su, Zhen-Yi Cai, Jun-Xian Wang, Tinggui Wang, Yongquan Xue, Min-Xuan Cai, Lulu Fan, Hengxiao Guo, Zhicheng He, Zizhao He, Xu-Fan Hu, Ji-an Jiang, Ning Jiang, Wen-Yong Kang, <strong>Lei Lei</strong>, et al. (2024). Could the Interband Lag of Active Galactic Nucleus Vary Randomly?. <strong>ApJ</strong>. [[DOI]](https://iopscience.iop.org/article/10.3847/1538-4357/ad86bc)[[arXiv]](https://arxiv.org/abs/2410.10100)
 
-- (24). Jin-Tai Wu, Jin-Da Li, Si-Yi Jiang, <strong>Lei Lei </strong>, Xiang-Hua Li. (2020). The difference method forsolving the reaction-diffusion equation —Planetary cooling model as an example(反应扩散方程的差分解法———以行星冷却模型为例). <strong>College Physics(大学物理)</strong>. [[DOI]](https://dxwl.bnu.edu.cn/EN/Y2020/V39/I03/72)
+- (24). Jin-Tai Wu, Si-Yi Jiang, <strong>Lei Lei </strong>, Bing-Qiu Chen. (2020). Mapping the Radial Velocities and Line Intensity Ratios of Diffuse Ionized Medium in the Orion Molecular Cloud Complex(猎户座分子云团中弥散电离介质的视向速度及线强度比分布). <strong>Acta Astronomica Sinica(天文学报)</strong>. [[PDF]](http://www.pmo.cas.cn/xscbw/twxb/xbll/2020_61/2020_61_6/202012/P020201202463611510182.pdf)[[NASA/ADS]](https://ui.adsabs.harvard.edu/abs/2020AcASn..61...68W/abstract)
+
+- (25). Jin-Tai Wu, Jin-Da Li, Si-Yi Jiang, <strong>Lei Lei </strong>, Xiang-Hua Li. (2020). The difference method forsolving the reaction-diffusion equation —Planetary cooling model as an example(反应扩散方程的差分解法———以行星冷却模型为例). <strong>College Physics(大学物理)</strong>. [[DOI]](https://dxwl.bnu.edu.cn/EN/Y2020/V39/I03/72)
